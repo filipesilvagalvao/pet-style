@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.cdnfonts.com/css/gilroy-bold" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+    <title>Pet&Style</title>
+</head>
+
+<body class="relative">
+    <header class="flex flex-wrap justify-between items-center gap-3 border border-b-gray-400 py-2">
+        <h1 class="w-28 m-auto font-bold flex gap-2 text-center"><i class="fa-solid fa-paw"></i> Pet&Style</h1>
+
+        <nav class="flex gap-2 m-auto items-center">
+            <a href="/" class="hover:bg-blue-300 px-2 py-2">Início</a>
+            <a href="#products" class="hover:bg-blue-300 px-2">Produtos</a>
+            <a href="#testimonials" class="hover:bg-blue-300 px-2">Depoimentos</a>
+            <a href="#contact" class="hover:bg-blue-300 px-2">Contato</a>
+        </nav>
+    </header>
+    <section
+        class="h-full bg-blue-500 flex flex-col flex-wrap items-center text-center justify-between py-3 px-2 lg:flex-row lg:px-30">
+        <div class="flex flex-col gap-3 text-center w-full lg:justify-center">
+            <h2 class="text-center text-2xl font-bold text-amber-50 lg:text-4xl">Estilo e Conforto para seu Pet</h2>
+            <p class="text-amber-100 text-xl opacity-70">Explore nossa coleção exclusiva com design moderno e qualidade
+                premium
+                para o bem-estar do seu pet.</p>
+        </div>
+        <div class="flex justify-center items-center w-full lg:justify-center lg:h-96">
+            <img src="img/muro.png" alt="cão e gato" class="w-auto h-full">
+        </div>
+    </section>
+    <section class="py-15 lg:px-72 lg:py-48 lg:flex lg:flex-col lg:justify-center lg:border-b" id="products">
+        <h2 class="text-center text-2xl font-bold py-3">Produtos <i class="fa-solid fa-store"></i></h2>
+        <div class="flex flex-wrap gap-1 justify-center lg:gap-3 ">
+            <article
+                class="w-9/20 border border-[rgba(0,0,0,0.27)] gap-2 px-2 py-6 flex justify-between  flex-col rounded shadow-xl lg:w-1/5 lg:text-center">
+                <figure class="flex flex-col justify-center items-center">
+                    <img src="img/caminha.png" alt="" class="w-full aspect-square">
+                    <figcaption class="truncate w-32">Caminha Confort Plus</figcaption>
+                </figure>
+                <div class="flex flex-col justify-center text-center h-10 gap-1">
+                    <span class=" font-bold rounded">189,90</span>
+                    <button
+                        class="border bg-blue-500 text-white hover:bg-blue-400 transition-colors px-1 py-2 rounded cursor-pointer">Comprar</button>
+                </div>
+            </article>
+
+            <article
+                class="w-9/20 border border-[rgba(0,0,0,0.27)] gap-2 px-2 py-6 flex justify-between  flex-col rounded shadow-xl lg:w-1/5 lg:text-center">
+                <figure class="flex flex-col justify-center items-center">
+                    <img src="img/coleira.webp" alt="" class="w-full aspect-square">
+                    <figcaption class="truncate w-32">Coleira Elegance</figcaption>
+                </figure>
+                <div class="flex flex-col justify-center text-center h-10 gap-1">
+                    <span class=" font-bold rounded">79,90</span>
+                    <button
+                        class="border bg-blue-500 text-white hover:bg-blue-400 transition-colors px-1 py-2 rounded cursor-pointer">Comprar</button>
+                </div>
+            </article>
+
+            <article
+                class="w-9/20 border border-[rgba(0,0,0,0.27)] gap-2 px-2 py-6 flex justify-between  flex-col rounded shadow-xl lg:w-1/5 lg:text-center">
+                <figure class="flex flex-col justify-center items-center">
+                    <img src="img/brinquedo.png" alt="" class="w-full aspect-square">
+                    <figcaption class="truncate w-32">Brinquedo Interativo</figcaption>
+                </figure>
+                <div class="flex flex-col justify-center text-center h-10 gap-1">
+                    <span class=" font-bold rounded">45,90</span>
+                    <button
+                        class="border bg-blue-500 text-white hover:bg-blue-400 transition-colors px-1 py-2 rounded cursor-pointer">Comprar</button>
+                </div>
+            </article>
+            <article
+                class="w-9/20 border border-[rgba(0,0,0,0.27)] gap-2 px-2 py-6 flex justify-between  flex-col rounded shadow-xl lg:w-1/5 lg:text-center">
+                <figure class="flex flex-col justify-center items-center">
+                    <img src="img/roupinha.png" alt="" class="w-full aspect-square">
+                    <figcaption class="truncate w-32">Roupinha Estilosa</figcaption>
+                </figure>
+                <div class="flex flex-col justify-center text-center h-10 gap-1">
+                    <span class=" font-bold rounded">129,90</span>
+                    <button
+                        class="border bg-blue-500 text-white hover:bg-blue-400 transition-colors px-1 py-2 rounded cursor-pointer">Comprar</button>
+                </div>
+            </article>
+        </div>
+    </section>
+    <section class="py-15 lg:px-72 lg:py-48 lg:flex lg:flex-col lg:justify-center lg:border-b" id="testimonials">
+        <h2 class="text-center text-2xl font-bold py-3">O que nossos clientes dizem <i
+                class="fa-brands fa-kakao-talk"></i></h2>
+
+        <div class="flex flex-col justify-center  gap-3">
+            <article class="border border-[rgba(0,0,0,0.27)] py-2 mx-5 rounded">
+                <p class="italic opacity-60 px-2 py-2">"Adorei os produtos da Pet&Style! A caminha que comprei para meu
+                    golden é incrivelmente confortável e combina perfeitamente com a decoração da minha casa."</p>
+                <div class="flex justify-center  gap-2">
+                    <img src="avatar/marina.jpg" alt="foto de Marina" class="w-12 h-12 rounded-full">
+                    <div class="flex justify-center items-center gap-2">
+                        <span>Marina Costa</span>
+                        <span>Cliente há 2 anos <i class="fa-solid fa-calendar-days"></i></span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="border border-[rgba(0,0,0,0.27)] py-2 mx-5 rounded">
+                <p class="italic opacity-60 px-2 py-2">"A qualidade dos produtos é excepcional! Meu gato adorou a nova
+                    caminha e os brinquedos. Entrega rápida e atendimento excelente."</p>
+                <div class="flex justify-center  gap-2">
+                    <img src="avatar/ricardo.jpg" alt="foto de ricardo" class="w-12 h-12 rounded-full">
+                    <div class="flex justify-center items-center gap-2">
+                        <span>Ricardo Silva</span>
+                        <span>Cliente há 1 anos <i class="fa-solid fa-calendar-days"></i></span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="border border-[rgba(0,0,0,0.27)] py-2 mx-5 rounded">
+                <p class="italic opacity-60 px-2 py-2">"Finalmente encontrei uma loja que une estilo e qualidade para
+                    pets. As coleiras são lindas e duráveis, e meu cachorro adora usar!"</p>
+                <div class="flex justify-center items-center gap-2">
+                    <img src="avatar/amanda.jpg" alt="foto de amanda" class="w-12 h-12 rounded-full">
+                    <div class="flex justify-center items-center gap-2">
+                        <span>Amanda Ferreira</span>
+                        <span>Cliente há 6 meses <i class="fa-solid fa-calendar-days"></i></span>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+    </section>
+    <section class="py-15 lg:px-72 lg:py-48 lg:flex lg:flex-col lg:justify-center lg:border-b" id="contact">
+        <h2 class="text-center text-2xl font-bold py-3">Fale conosco <i class="fa-solid fa-comments"></i></h2>
+        <form
+            class="px-2 py-2 m-5 border border-[rgba(0,0,0,0.27)] rounded bg-blue-400 text-amber-50 flex flex-col gap-4">
+            <h3 class="text-center text-2xl font-bold py-3">Envie sua mensagem</h3>
+            <div class="flex flex-wrap">
+                <label for="name" class="block w-full">Nome</label>
+                <input type="text" id="nome" class="border w-full bg-white text-black">
+            </div>
+            <div class="flex flex-wrap">
+                <label for="email" class="block w-full">Email</label>
+                <input type="email" id="email" class="border w-full bg-white text-black">
+            </div>
+            <div class="flex flex-wrap">
+                <label for="subject" class="block w-full">Assunto</label>
+                <input type="text" id="subject" class="border w-full bg-white text-black">
+            </div>
+
+            <div class="flex flex-col flex-wrap">
+                <label for="text">Texto</label>
+                <textarea id="text" class="h-30 border rounded bg-white text-black"></textarea>
+            </div>
+            <button class="border bg-blue-200 text-black rounded p-1.5">Enviar <i
+                    class="fa-solid fa-paper-plane"></i></button>
+        </form>
+    </section>
+    <footer class="bg-blue-500 text-white py-5">
+        <div class="flex flex-col gap-8 justify-center items-center px-5 lg:flex-row">
+            <ul class="w-full border-b lg:flex lg:flex-col lg:items-center ">
+                <li><i class="fa-solid fa-envelope"></i> contato@petestyle.com</li>
+                <li><i class="fa-solid fa-phone"></i> (99)9999-9999</li>
+                <li><i class="fa-solid fa-location-dot"></i> Rua dos Animais, 123 - São Paulo, SP</li>
+            </ul>
+            <ul class="w-full border-b lg:flex lg:flex-col lg:items-center">
+                <li><i class="fa-solid fa-clock"></i> Seg a Sex: 9h às 18h</li>
+                <li><i class="fa-solid fa-clock"></i> Sab: 9h às 13h</li>
+                <li><i class="fa-solid fa-clock"></i> Domingos e Feriados: Fechado</li>
+            </ul>
+        </div>
+        <p class="text-center mt-5">&copy; Todos os direitos reservados - <span class="w-28 m-auto font-bold"><i
+                    class="fa-solid fa-paw"></i> Pet&Style</span> <span class="date_now"></span></p>
+    </footer>
+    <button class="bg-green-400 text-white rounded-full w-12 h-12 fixed bottom-4 right-4 cursor-pointer"><i class="fa-brands fa-whatsapp text-2xl"></i></button>
+</body>
+
+</html>
